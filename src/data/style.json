@@ -1,1 +1,12 @@
-{"--main-bg-color":"#003366","--text-color":"#ffffff","--link-color":"#0099cc","--nav-bg-color":"#004080","--nav-hover-bg-color":"#336699","--button-bg-color":"#005f99","--button-hover-bg-color":"#007acc","--content-bg-color":"rgba(0, 51, 102, 0.5)","--default-text-color":"#cccccc","--highlight-section-bg-color":"#005f99"}
+{
+  "--main-bg-color": "#6f4c3e",
+  "--text-color": "#ffffff",
+  "--link-color": "#a0522d",
+  "--nav-bg-color": "#4b2e2e",
+  "--nav-hover-bg-color": "#6d4c4c",
+  "--button-bg-color": "#855e42",
+  "--button-hover-bg-color": "#9c7a5c",
+  "--content-bg-color": "rgba(111, 76, 62, 0.5)",
+  "--default-text-color": "#dcdcdc",
+  "--highlight-section-bg-color": "#8c3a3a"
+}

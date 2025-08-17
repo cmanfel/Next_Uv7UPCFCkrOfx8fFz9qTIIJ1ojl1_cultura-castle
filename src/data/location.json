@@ -1,1 +1,129 @@
-{"address":"2800 Northeast 16th Avenue, Wilton Manors, FL, USA","geoCode":{"lat":26.1625044,"lng":-80.1262402},"mapImageUrl":"https://storage.googleapis.com/hostrapp_public/BlmK2BhX1kM1icOUMWzXYR8wQUO2/villa/map.png","googleMapsUrl":"","nearbyCategories":[{"category":"Dining","place_type":"restaurant","description":"Wilton Manors offers a diverse culinary scene within walking distance. Enjoy upscale French cuisine at La Crepe Bistro (0.4 miles), savor authentic Italian flavors at Louie Bossi Ristorante (0.6 miles), or indulge in modern American fare at The Blue Moon (0.7 miles).","notable_places":["La Crepe Bistro","Louie Bossi Ristorante","The Blue Moon"],"image_prompt":"A photorealistic image of a charming outdoor patio at a restaurant in Wilton Manors, Florida, with fairy lights and lush greenery.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-mM4P98I7mgukdQjy7vvn6CS1.png?st=2025-02-02T18%3A26%3A35Z&se=2025-02-02T20%3A26%3A35Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T00%3A42%3A45Z&ske=2025-02-03T00%3A42%3A45Z&sks=b&skv=2024-08-04&sig=bEYHV/fTy3zM2AYOxViwoJmISXkf3eZ6NPaeJzMx6Wg%3D"},{"category":"Coffee","place_type":"cafe","description":"Start your day with a caffeine fix from local cafes like The Grind (0.3 miles), offering specialty coffee and pastries, or Crema Coffee & Tea (0.5 miles), known for its cozy atmosphere and unique blends.","notable_places":["The Grind","Crema Coffee & Tea"],"image_prompt":"A photorealistic image of a modern cafe in Wilton Manors, Florida, with exposed brick walls, comfortable seating, and a variety of coffee drinks on display.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-TOJQld49ZcUwttrLtPG6nCfZ.png?st=2025-02-02T18%3A26%3A47Z&se=2025-02-02T20%3A26%3A47Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T00%3A43%3A14Z&ske=2025-02-03T00%3A43%3A14Z&sks=b&skv=2024-08-04&sig=GAUF5PbNtruDgT5etgTSkbPPB%2Bbd2h9QsjaDV/zzslQ%3D"},{"category":"Attractions","place_type":"tourist_attraction","description":"Immerse yourself in the vibrant culture of Wilton Manors. Explore the Stonewall National Museum & Archives (0.8 miles), dedicated to LGBTQ+ history, or visit the scenic Colohatchee Park (0.9 miles), perfect for picnics and nature walks.","notable_places":["Stonewall National Museum & Archives","Colohatchee Park"],"image_prompt":"A photorealistic image of the Stonewall National Museum & Archives in Wilton Manors, Florida, with a rainbow flag prominently displayed.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-h9b3bKpQl7RXi0tJOUq8Hwoo.png?st=2025-02-02T18%3A27%3A05Z&se=2025-02-02T20%3A27%3A05Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T00%3A34%3A35Z&ske=2025-02-03T00%3A34%3A35Z&sks=b&skv=2024-08-04&sig=fGWOsgn9tFwOAnO/weVHPYoQWvk4jdaf90OZGgbGFsY%3D"},{"category":"Activities","place_type":"amusement_park","description":"Embark on thrilling adventures at Xtreme Action Park (1.1 miles), featuring go-karts, mini-golf, and laser tag. For a unique experience, visit the Escape Room Fort Lauderdale (1.2 miles) and test your problem-solving skills.","notable_places":["Xtreme Action Park","Escape Room Fort Lauderdale"],"image_prompt":"A photorealistic image of a group of people having fun at Xtreme Action Park in Wilton Manors, Florida, riding go-karts and playing mini-golf.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-UUfxW5YsMcTk8zJiPMS4tDdP.png?st=2025-02-02T18%3A27%3A19Z&se=2025-02-02T20%3A27%3A19Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T00%3A30%3A27Z&ske=2025-02-03T00%3A30%3A27Z&sks=b&skv=2024-08-04&sig=QPgutjqTO68yzW8mhi46xnRI3gNEmDunCtterRuv5i0%3D"},{"category":"Recreational","place_type":"park","description":"Relax and rejuvenate at Hugh Taylor Birch State Park (1.3 miles), offering stunning natural landscapes, hiking trails, and kayaking opportunities. For a more urban experience, visit Wilton Manors' Village Green (0.5 miles), ideal for leisurely strolls and people-watching.","notable_places":["Hugh Taylor Birch State Park","Wilton Manors' Village Green"],"image_prompt":"A photorealistic image of a couple enjoying a picnic at Hugh Taylor Birch State Park in Wilton Manors, Florida, with a view of the Intracoastal Waterway.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-PzVi25nJWGJcsXXRVp9s91wD.png?st=2025-02-02T18%3A27%3A33Z&se=2025-02-02T20%3A27%3A33Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T01%3A02%3A47Z&ske=2025-02-03T01%3A02%3A47Z&sks=b&skv=2024-08-04&sig=HHMPyAhgmbL/c4YfvloVn9pOOe8kHaxodstiWtdo7EY%3D"},{"category":"Shopping","place_type":"shopping_mall","description":"Treat yourself to a shopping spree at The Galleria at Fort Lauderdale (1.5 miles), a renowned mall with high-end boutiques and department stores. For unique finds and local crafts, explore the Wilton Manors Antique Market (0.7 miles).","notable_places":["The Galleria at Fort Lauderdale","Wilton Manors Antique Market"],"image_prompt":"A photorealistic image of the interior of The Galleria at Fort Lauderdale, Florida, showcasing luxury brands and a stylish atmosphere.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-8yCN5E2jmvVUjIQWk2DOXn6z.png?st=2025-02-02T18%3A27%3A44Z&se=2025-02-02T20%3A27%3A44Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T00%3A31%3A06Z&ske=2025-02-03T00%3A31%3A06Z&sks=b&skv=2024-08-04&sig=dhAKeQm8m1iYIeVLOhpSOf%2BiERkokPGThzeE%2BjsEc98%3D"},{"category":"Convenience","place_type":"grocery_or_supermarket","description":"Stock up on essentials and groceries at Publix Super Market (0.4 miles), conveniently located within walking distance. For a wider selection, visit Whole Foods Market (1.0 miles).","notable_places":["Publix Super Market","Whole Foods Market"],"image_prompt":"A photorealistic image of a well-stocked grocery store in Wilton Manors, Florida, with fresh produce, a variety of packaged goods, and friendly staff.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-e23q54e5awvaWgzct2Gjk6xk.png?st=2025-02-02T18%3A27%3A57Z&se=2025-02-02T20%3A27%3A57Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T00%3A42%3A08Z&ske=2025-02-03T00%3A42%3A08Z&sks=b&skv=2024-08-04&sig=BxHUSvf%2Balv43y2PVGZaKTktqeyveY/uaeylUMMaOfM%3D"},{"category":"Transportation Hubs","place_type":"airport","description":"Fort Lauderdale-Hollywood International Airport (FLL) is situated approximately 8 miles away, offering convenient domestic and international flights. For train services, the nearest station is Fort Lauderdale Amtrak Station (11 miles away).","notable_places":["Fort Lauderdale-Hollywood International Airport (FLL)","Fort Lauderdale Amtrak Station"],"image_prompt":"A photorealistic image of the Fort Lauderdale-Hollywood International Airport (FLL) terminal, with airplanes taking off and landing.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-1wQyiRMfKUokZgvuloOE6ulR.png?st=2025-02-02T18%3A28%3A12Z&se=2025-02-02T20%3A28%3A12Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T00%3A26%3A48Z&ske=2025-02-03T00%3A26%3A48Z&sks=b&skv=2024-08-04&sig=34t3/jPW8jdjuU0LifrfMTRvv2vC6gcSBYcof2Sg9pc%3D"},{"category":"Other Services","place_type":"spa","description":"Indulge in pampering treatments at The Spa at The Westin Fort Lauderdale (1.4 miles), offering a range of massages, facials, and body treatments. For a more holistic approach, visit The Yoga Studio of Wilton Manors (0.6 miles), providing yoga classes and meditation sessions.","notable_places":["The Spa at The Westin Fort Lauderdale","The Yoga Studio of Wilton Manors"],"image_prompt":"A photorealistic image of a luxurious spa treatment room at The Spa at The Westin Fort Lauderdale, Florida, with candles, soft lighting, and a serene atmosphere.","imageUrl":"https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-RL7aE2eEJuwXgc3d04ALH1fu.png?st=2025-02-02T18%3A28%3A26Z&se=2025-02-02T20%3A28%3A26Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=d505667d-d6c1-4a0a-bac7-5c84a87759f8&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-02-02T00%3A41%3A45Z&ske=2025-02-03T00%3A41%3A45Z&sks=b&skv=2024-08-04&sig=jXKbRvgbEubhZWfp72NQR%2BWVoImo8RFkOkKzdcfWqUM%3D"}]}
+{
+  "address": "2278 Cultura Circle, Mount Pleasant, SC, USA",
+  "geoCode": {
+    "lat": 32.8329511,
+    "lng": -79.79849229999999
+  },
+  "mapImageUrl": "https://storage.googleapis.com/hostrapp_public/Uv7UPCFCkrOfx8fFz9qTIIJ1ojl1/cultura-castle/map.png",
+  "googleMapsUrl": "",
+  "nearbyCategories": [
+    {
+      "category": "Delicious Local Restaurants for Dining Out",
+      "place_type": "restaurant",
+      "description": "Enjoy a variety of dining options within a short drive. Restaurants like 'Page's Okra Grill' (approx. 5 min drive) and 'Nico Oysters + Seafood' are popular choices for seafood and Southern cuisine.",
+      "notable_places": [
+        "Page's Okra Grill",
+        "Nico Oysters + Seafood",
+        "Tavern & Table"
+      ],
+      "image_prompt": "A photorealistic image of a lively outdoor patio scene at a restaurant in Mount Pleasant, South Carolina, with patrons enjoying fresh seafood and Southern dishes. The sun is setting, casting a warm glow on the scene.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-1Hr6My4piO8pJ8u2lyVrSNxq.png?st=2025-08-11T23%3A19%3A22Z&se=2025-08-12T01%3A19%3A22Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=b1a0ae1f-618f-4548-84fd-8b16cacd5485&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T21%3A51%3A12Z&ske=2025-08-12T21%3A51%3A12Z&sks=b&skv=2024-08-04&sig=kEJYGfUpWOwAuG9uSo/86rrWlntEDLv4popq0omUoIc%3D"
+    },
+    {
+      "category": "Cozy Coffee Shops and Cafes for a Morning Brew",
+      "place_type": "cafe",
+      "description": "Start your day with a great cup of coffee at nearby cafes. 'Metto Coffee & Tea' and 'The Daily' (approx. 5-10 min drive) offer excellent coffee and light bites.",
+      "notable_places": [
+        "Metto Coffee & Tea",
+        "The Daily",
+        "Collective Coffee"
+      ],
+      "image_prompt": "A photorealistic image of a cozy coffee shop interior in Mount Pleasant, SC. Sunlight streams through the window, illuminating a barista expertly preparing a latte. Customers are relaxed and enjoying their coffee.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-m2EGBiat3K0sRCiDvF0fehw8.png?st=2025-08-11T23%3A19%3A34Z&se=2025-08-12T01%3A19%3A34Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=77e5a8ec-6bd1-4477-8afc-16703a64f029&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-12T00%3A19%3A34Z&ske=2025-08-13T00%3A19%3A34Z&sks=b&skv=2024-08-04&sig=b1L31HW7GRWkp%2BEWTB1BctBZgZprqGTUKIzdeOEr5Vc%3D"
+    },
+    {
+      "category": "Popular Tourist Attractions and Landmarks",
+      "place_type": "tourist_attraction",
+      "description": "Explore historical sites and attractions like 'Boone Hall Plantation' (approx. 15 min drive) and 'Fort Sumter', offering a glimpse into the region's rich history. Charleston Historic District is also a short drive away.",
+      "notable_places": [
+        "Boone Hall Plantation",
+        "Fort Sumter Visitor Education Center",
+        "Charleston Historic District"
+      ],
+      "image_prompt": "A photorealistic image of Boone Hall Plantation in Mount Pleasant, South Carolina, showcasing the iconic Avenue of Oaks leading to the historic house. The image should convey a sense of Southern charm and historical significance.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-fq6qESPhhm4PZiJeoBqS2mjz.png?st=2025-08-11T23%3A19%3A48Z&se=2025-08-12T01%3A19%3A48Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=cc612491-d948-4d2e-9821-2683df3719f5&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T04%3A12%3A31Z&ske=2025-08-12T04%3A12%3A31Z&sks=b&skv=2024-08-04&sig=NKogu3e2BGX77Yw9k7OBRjMSc09A3ZnomLHCeHA%2B3p4%3D"
+    },
+    {
+      "category": "Recreational Activities: Beaches and Water Sports",
+      "place_type": "natural_feature",
+      "description": "Enjoy the beautiful beaches of Isle of Palms (approx. 20 min drive) or Sullivan's Island (approx. 25 min drive). Opportunities for swimming, sunbathing, and water sports abound.",
+      "notable_places": [
+        "Isle of Palms Beach",
+        "Sullivan's Island Beach",
+        "Shem Creek Park"
+      ],
+      "image_prompt": "A photorealistic image of a pristine beach on Isle of Palms, South Carolina, with crystal-clear turquoise water and white sand. People are swimming, sunbathing, and enjoying various water sports under a bright, sunny sky.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-KZprzeMLk9SyMnLYYWgZwMwf.png?st=2025-08-11T23%3A20%3A06Z&se=2025-08-12T01%3A20%3A06Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=f1dafa11-a0c2-4092-91d4-10981fbda051&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T11%3A08%3A19Z&ske=2025-08-12T11%3A08%3A19Z&sks=b&skv=2024-08-04&sig=UDh2M9UXGaK%2B%2B01hfM%2BD4nQkNnXBnUFiUbFpP4zubH8%3D"
+    },
+    {
+      "category": "Retail Shopping Centers and Boutiques",
+      "place_type": "shopping_mall",
+      "description": "Find retail therapy at nearby shopping centers. Mount Pleasant Towne Centre (approx. 10 min drive) offers a variety of shops and restaurants.",
+      "notable_places": [
+        "Mount Pleasant Towne Centre",
+        "Belle Hall Shopping Center",
+        "Park West Village"
+      ],
+      "image_prompt": "A photorealistic image of Mount Pleasant Towne Centre, showcasing a bustling outdoor shopping area with diverse storefronts, well-maintained landscaping, and shoppers enjoying the atmosphere.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-gmq4rZK52mDeiXIsaN1usM5v.png?st=2025-08-11T23%3A20%3A19Z&se=2025-08-12T01%3A20%3A19Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=f1dafa11-a0c2-4092-91d4-10981fbda051&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T19%3A59%3A23Z&ske=2025-08-12T19%3A59%3A23Z&sks=b&skv=2024-08-04&sig=NYA6ubpluahecHOdrZtAPXrEYkIrtqEvG0T5CP30OuE%3D"
+    },
+    {
+      "category": "Convenient Grocery Stores for Daily Needs",
+      "place_type": "grocery_or_supermarket",
+      "description": "Easily stock up on groceries and essentials at nearby stores. 'Harris Teeter' and 'Publix' (within 5-10 min drive) provide a wide selection of products.",
+      "notable_places": [
+        "Harris Teeter",
+        "Publix Super Market",
+        "Trader Joe's"
+      ],
+      "image_prompt": "A photorealistic image of the interior of a clean and well-stocked Harris Teeter grocery store in Mount Pleasant, SC. Focus on fresh produce and local food items.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-2ysSMZE21px099TgYLBtuqch.png?st=2025-08-11T23%3A20%3A32Z&se=2025-08-12T01%3A20%3A32Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=cc612491-d948-4d2e-9821-2683df3719f5&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T02%3A03%3A28Z&ske=2025-08-12T02%3A03%3A28Z&sks=b&skv=2024-08-04&sig=1DmZq3LtVpJvki7aCUSEXuOWrC93lm/vOB5FsGBs/qI%3D"
+    },
+    {
+      "category": "Transportation Hubs: Airport Access",
+      "place_type": "airport",
+      "description": "Convenient access to Charleston International Airport (CHS) (approx. 30 min drive) facilitates easy travel to and from the area.",
+      "notable_places": [
+        "Charleston International Airport (CHS)"
+      ],
+      "image_prompt": "A photorealistic image of the exterior of Charleston International Airport (CHS) during the daytime, showing the terminal building, signage, and arriving/departing vehicles.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-bSVUPfin85KzZpoMLj04ki0q.png?st=2025-08-11T23%3A20%3A43Z&se=2025-08-12T01%3A20%3A43Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=77e5a8ec-6bd1-4477-8afc-16703a64f029&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T18%3A39%3A28Z&ske=2025-08-12T18%3A39%3A28Z&sks=b&skv=2024-08-04&sig=2NdhUjj8ywWBWM%2BhlVVSj57/ASKZhM7ULqa3xEFEBqQ%3D"
+    },
+    {
+      "category": "Car Rental Services for Exploring the Area",
+      "place_type": "car_rental",
+      "description": "Several car rental agencies are available near the airport. 'Hertz' and 'Enterprise Rent-A-Car' offer a variety of vehicles to suit your travel needs.",
+      "notable_places": [
+        "Hertz",
+        "Enterprise Rent-A-Car",
+        "Avis Car Rental"
+      ],
+      "image_prompt": "A photorealistic image of a car rental agency lot near Charleston airport, showcasing a selection of various car models available for rent. The image should depict a sunny day and a clean, organized rental facility.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-QaN0CHAhWsZHNy1kPEaHO1kl.png?st=2025-08-11T23%3A20%3A57Z&se=2025-08-12T01%3A20%3A57Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=ed3ea2f9-5e38-44be-9a1b-7c1e65e4d54f&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T04%3A06%3A26Z&ske=2025-08-12T04%3A06%3A26Z&sks=b&skv=2024-08-04&sig=RSVjuUHHm%2BhIIzXM9IhP5dIVm4Nl0HInYD8isqCnUNA%3D"
+    },
+    {
+      "category": "Vacation Rentals Management & Cleaning Services",
+      "place_type": "real_estate_agency",
+      "description": "Access to local vacation rental management companies that can assist with guest services, cleaning, and property maintenance, such as 'East Islands Rentals'.",
+      "notable_places": [
+        "East Islands Rentals",
+        "Luxury Simplified Retreats",
+        "Charleston Coast Vacations"
+      ],
+      "image_prompt": "Photorealistic image showcasing a modern, well-furnished vacation rental property in Mount Pleasant, SC, highlighting cleanliness and inviting decor, emphasizing a comfortable vacation atmosphere.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-z6J5eR1zNV2X81oCWqLzfJgz.png?st=2025-08-11T23%3A21%3A10Z&se=2025-08-12T01%3A21%3A10Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=b1a0ae1f-618f-4548-84fd-8b16cacd5485&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T06%3A16%3A34Z&ske=2025-08-12T06%3A16%3A34Z&sks=b&skv=2024-08-04&sig=wAY4Hn/2oaUoiClUq0prTaU/UO1QTyWTgLLpYuE7VWo%3D"
+    },
+    {
+      "category": "Pharmacies and Drug Stores for Healthcare Needs",
+      "place_type": "pharmacy",
+      "description": "Convenient access to pharmacies like 'CVS Pharmacy' and 'Walgreens' (within 5-10 min drive) for prescriptions and over-the-counter medications.",
+      "notable_places": [
+        "CVS Pharmacy",
+        "Walgreens",
+        "Harris Teeter Pharmacy"
+      ],
+      "image_prompt": "A photorealistic image of the exterior of a CVS Pharmacy in Mount Pleasant, SC, during the daytime, showing customers entering and exiting the store, with clear signage and well-lit surroundings.",
+      "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-mZ6lijKy7jBlPtkrsrp7fcyl/user-cUN1z1n3ziDzkoNWF0Y97bNo/img-xnufDBYTELDMa3OCqoquUt9G.png?st=2025-08-11T23%3A21%3A23Z&se=2025-08-12T01%3A21%3A23Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=8b33a531-2df9-46a3-bc02-d4b1430a422c&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-11T15%3A13%3A16Z&ske=2025-08-12T15%3A13%3A16Z&sks=b&skv=2024-08-04&sig=PI5EvFY8wo3krAXY8rHL39IAizKxuG2Zf204QtvydvY%3D"
+    }
+  ]
+}
